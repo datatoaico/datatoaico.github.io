@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>try{var __t=localStorage.getItem('dt-theme')||((new URLSearchParams(location.search)).get('theme'));if(__t!=='dark'&&__t!=='light')__t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',__t)}catch(e){}</script>
+<title>What AI labs actually buy: SOPs, tickets and project histories | DatatoAI</title>
+<meta name="description" content="AI labs license real operational documentation: SOPs, support tickets, CRM records and project histories. What qualifies, what does not, and why.">
+<link rel="canonical" href="https://datatoai.co/guide-what-ai-labs-buy.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b1220; --ink2:#33415c; --muted:#5c6b85;
+  --bg:#f6f8fc; --card:#ffffff; --line:#e3e9f4;
+  --blue:#2f6bff; --blue2:#1e4fd6; --violet:#7c5cff;
+  --green:#12a15c; --green-bg:#e7f8f0;
+  --radius:18px; --shadow:0 10px 30px rgba(15,35,80,.08);
+}
+[data-theme=dark]{color-scheme:dark;--ink:#e8edf7;--ink2:#b9c3d8;--muted:#8fa0bd;--bg:#0b1220;--card:#141d31;--line:#273350;--blue:#5a8bff;--blue2:#7ba2ff;--violet:#9d86ff;--green:#2fbf7a;--green-bg:#0f2c20;--shadow:0 10px 30px rgba(0,0,0,.45)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:50;background:rgba(246,248,252,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+[data-theme=dark] nav{background:rgba(11,18,32,.85)}
+.nav-in{max-width:1120px;margin:0 auto;padding:12px 22px;display:flex;align-items:center;gap:16px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:19px}
+.logo b{color:var(--blue)}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:10px}
+.back{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500}
+.back:hover{color:var(--ink)}
+.tt{background:none;border:1px solid var(--line);border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink2)}
+.langsel{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:6px 8px;font:inherit;font-size:13.5px}
+main{padding:52px 0 70px}
+.eyebrow{display:inline-block;background:#e8efff;border:1px solid #cfddff;color:var(--blue2);border-radius:999px;padding:4px 14px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+[data-theme=dark] .eyebrow{background:#1a2742;border-color:#2c3d63;color:#9db8ff}
+h1{font-family:"Space Grotesk",Inter,sans-serif;font-size:clamp(28px,4.6vw,40px);line-height:1.15;margin:18px 0 14px;letter-spacing:-.01em}
+.meta{color:var(--muted);font-size:13.5px;margin-bottom:30px}
+article h2{font-family:"Space Grotesk",Inter,sans-serif;font-size:22px;margin:34px 0 10px}
+article p{margin:12px 0;color:var(--ink2)}
+article ul{margin:12px 0 12px 4px;padding-left:20px;color:var(--ink2)}
+article li{margin:6px 0}
+article b{color:var(--ink)}
+.cta{margin-top:44px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px;text-align:center}
+.cta h2{font-family:"Space Grotesk",Inter,sans-serif;font-size:20px;margin-bottom:8px}
+.cta p{color:var(--muted);font-size:14.5px;margin-bottom:16px}
+.btn{display:inline-block;border-radius:12px;padding:12px 22px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.btn-p{background:linear-gradient(135deg,var(--blue),var(--violet));color:#fff}
+.btn-g{background:var(--card);color:var(--ink);border-color:var(--line);margin-left:10px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:13.5px}
+.f-grid{max-width:1120px;margin:0 auto;padding:0 22px;display:grid;gap:6px}
+a.inl{color:var(--blue)}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-in">
+    <a class="logo" href="/"><img src="/logo-star.png" alt="" width="30" height="30">Datato<b>AI</b></a>
+    <div class="nav-right">
+      <a class="back" href="/#guides" data-t="back">← All guides</a>
+      <button class="tt" id="themebtn" type="button" aria-label="Theme"><svg id="tmoon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg id="tsun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <select class="langsel" id="langsel" aria-label="Language">
+        <option value="en">EN</option><option value="de">DE</option><option value="fr">FR</option><option value="nl">NL</option>
+      </select>
+    </div>
+  </div>
+</nav>
+<main>
+  <div class="wrap">
+    <span class="eyebrow" data-t="eb">Guide</span>
+    <h1 data-t="h1">What AI labs actually buy</h1>
+    <div class="meta" data-t="meta"></div>
+    <article id="art" data-t="body" data-t-html></article>
+    <div class="cta">
+      <h2 data-t="cta_h">Check whether your company qualifies</h2>
+      <p data-t="cta_p">Two minutes, an indicative payout range, no obligations.</p>
+      <a class="btn btn-p" href="/#quiz" data-t="cta_q">Open the qualifier</a>
+      <a class="btn btn-g" href="/#contact" data-t="cta_c">Ask a question</a>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="f-grid">
+    <div data-t="foot1">© 2026 DatatoAI · Independent intermediary, not part of micro1</div>
+    <div class="f-addr" data-t="foot_addr">Токтоналиева, 153/1, Bishkek, Kyrgyzstan</div>
+  </div>
+</footer>
+<script>
+var L = {"en": {"back": "← All guides", "eb": "Guide", "meta": "DatatoAI guides · 5 min read", "cta_h": "Check whether your company qualifies", "cta_p": "Two minutes, an indicative payout range, no obligations.", "cta_q": "Open the qualifier", "cta_c": "Ask a question", "foot1": "© 2026 DatatoAI · Independent intermediary, not part of micro1", "foot_addr": "Токтоналиева, 153/1, Bishkek, Kyrgyzstan", "title": "What AI labs actually buy: SOPs, tickets and project histories | DatatoAI", "h1": "What AI labs actually buy", "body": "<p>Frontier AI labs train agents to do real office work: answer customers, process invoices, run projects. To teach that, they need records of how the work is actually done, not textbooks. That is what they license from companies.</p>\n<h2>The data that qualifies</h2>\n<ul><li><b>SOPs and playbooks</b>: step-by-step instructions your team really uses, including edge cases and escalations.</li>\n<li><b>Support tickets</b>: the full thread, from the customer's problem to the resolution, with internal notes.</li>\n<li><b>CRM records</b>: deal histories, call notes, reasons won and lost.</li>\n<li><b>Project histories</b>: tasks, comments and decisions in tools like Jira, Asana, Notion or Linear.</li>\n<li><b>Knowledge bases</b>: internal wikis, onboarding docs, process documentation.</li></ul>\n<h2>What usually does not qualify</h2>\n<p>Public marketing content, templates downloaded from the internet, and thin records: a hundred tickets that all say \"reset the password\" teach an agent very little. Labs look for depth, variety and real decision-making.</p>\n<h2>Why companies, not freelancers</h2>\n<p>One person's records show one style. A company's records show how a whole organization handles thousands of situations over years, which is exactly the distribution an agent must learn. That is why programs like micro1's Enterprise Data Partnership ask for 30+ employees and accumulated documentation.</p>\n<h2>Language matters</h2>\n<p>Documentation needs to be in English, and your representatives communicate with the lab in English. If your records are in another language, a translated subset can sometimes still work; ask us before you rule yourself out.</p>"}, "de": {"back": "← Alle Guides", "eb": "Guide", "meta": "DatatoAI Guides · 5 Min. Lesezeit", "cta_h": "Prüfen Sie, ob Ihr Unternehmen passt", "cta_p": "Zwei Minuten, eine unverbindliche Spanne, keine Verpflichtungen.", "cta_q": "Qualifier öffnen", "cta_c": "Frage stellen", "foot1": "© 2026 DatatoAI · Unabhängiger Vermittler, nicht Teil von micro1", "foot_addr": "Токтоналиева, 153/1, Bishkek, Kyrgyzstan", "title": "Was KI-Labore wirklich kaufen: SOPs, Tickets und Projektverläufe | DatatoAI", "h1": "Was KI-Labore wirklich kaufen", "body": "<p>Führende KI-Labore trainieren Agenten für echte Büroarbeit: Kunden antworten, Rechnungen verarbeiten, Projekte steuern. Dafür brauchen sie Aufzeichnungen darüber, wie die Arbeit wirklich erledigt wird, keine Lehrbücher. Genau das lizenzieren sie von Unternehmen.</p>\n<h2>Daten, die sich eignen</h2>\n<ul><li><b>SOPs und Playbooks</b>: Schritt-für-Schritt-Anleitungen, die Ihr Team wirklich nutzt, inklusive Sonderfälle und Eskalationen.</li>\n<li><b>Support-Tickets</b>: der komplette Verlauf, vom Kundenproblem bis zur Lösung, mit internen Notizen.</li>\n<li><b>CRM-Einträge</b>: Deal-Historien, Gesprächsnotizen, Gründe für Gewinn und Verlust.</li>\n<li><b>Projektverläufe</b>: Aufgaben, Kommentare und Entscheidungen in Tools wie Jira, Asana, Notion oder Linear.</li>\n<li><b>Wissensdatenbanken</b>: interne Wikis, Onboarding-Docs, Prozessdokumentation.</li></ul>\n<h2>Was sich meist nicht eignet</h2>\n<p>Öffentlicher Marketing-Content, aus dem Internet geladene Vorlagen und dünne Aufzeichnungen: Hundert Tickets, die alle \"Passwort zurücksetzen\" sagen, lehren einen Agenten wenig. Labore suchen Tiefe, Vielfalt und echte Entscheidungen.</p>\n<h2>Warum Unternehmen, nicht Freelancer</h2>\n<p>Die Aufzeichnungen einer Person zeigen einen Stil. Die eines Unternehmens zeigen, wie eine ganze Organisation über Jahre Tausende Situationen löst, genau die Verteilung, die ein Agent lernen muss. Deshalb verlangen Programme wie die Enterprise Data Partnership von micro1 über 30 Mitarbeiter und gewachsene Dokumentation.</p>\n<h2>Sprache ist wichtig</h2>\n<p>Die Dokumentation muss auf Englisch vorliegen, und Ihre Ansprechpartner kommunizieren mit dem Labor auf Englisch. Sind Ihre Unterlagen in einer anderen Sprache, kann manchmal ein übersetzter Auszug funktionieren; fragen Sie uns, bevor Sie sich selbst ausschließen.</p>"}, "fr": {"back": "← Tous les guides", "eb": "Guide", "meta": "Guides DatatoAI · 5 min de lecture", "cta_h": "Vérifiez si votre entreprise est éligible", "cta_p": "Deux minutes, une fourchette indicative, sans engagement.", "cta_q": "Ouvrir le qualificateur", "cta_c": "Poser une question", "foot1": "© 2026 DatatoAI · Intermédiaire indépendant, ne fait pas partie de micro1", "foot_addr": "Токтоналиева, 153/1, Bishkek, Kyrgyzstan", "title": "Ce que les labos d'IA achètent vraiment : SOP, tickets et historiques | DatatoAI", "h1": "Ce que les labos d'IA achètent vraiment", "body": "<p>Les labos d'IA de pointe entraînent des agents à faire du vrai travail de bureau : répondre aux clients, traiter des factures, mener des projets. Pour cela, il leur faut des traces de la façon dont le travail est réellement fait, pas des manuels. C'est ce qu'ils licencient auprès des entreprises.</p>\n<h2>Les données qui conviennent</h2>\n<ul><li><b>SOP et playbooks</b> : des instructions pas à pas que votre équipe utilise vraiment, cas particuliers et escalades inclus.</li>\n<li><b>Tickets support</b> : le fil complet, du problème du client à la résolution, avec les notes internes.</li>\n<li><b>Enregistrements CRM</b> : historiques de deals, notes d'appels, raisons de gain et de perte.</li>\n<li><b>Historiques de projets</b> : tâches, commentaires et décisions dans des outils comme Jira, Asana, Notion ou Linear.</li>\n<li><b>Bases de connaissances</b> : wikis internes, docs d'onboarding, documentation des processus.</li></ul>\n<h2>Ce qui ne convient généralement pas</h2>\n<p>Le contenu marketing public, les modèles téléchargés sur internet et les archives pauvres : cent tickets qui disent tous \"réinitialiser le mot de passe\" n'apprennent pas grand-chose à un agent. Les labos cherchent de la profondeur, de la variété et de vraies décisions.</p>\n<h2>Pourquoi des entreprises, pas des freelances</h2>\n<p>Les archives d'une personne montrent un style. Celles d'une entreprise montrent comment toute une organisation traite des milliers de situations pendant des années, exactement la distribution qu'un agent doit apprendre. C'est pourquoi des programmes comme l'Enterprise Data Partnership de micro1 demandent 30 employés ou plus et une documentation accumulée.</p>\n<h2>La langue compte</h2>\n<p>La documentation doit être en anglais, et vos représentants échangent avec le labo en anglais. Si vos documents sont dans une autre langue, un sous-ensemble traduit peut parfois convenir ; demandez-nous avant de vous exclure vous-même.</p>"}, "nl": {"back": "← Alle gidsen", "eb": "Gids", "meta": "DatatoAI-gidsen · 5 min lezen", "cta_h": "Controleer of uw bedrijf in aanmerking komt", "cta_p": "Twee minuten, een indicatieve marge, geen verplichtingen.", "cta_q": "Open de kwalificatiecheck", "cta_c": "Stel een vraag", "foot1": "© 2026 DatatoAI · Onafhankelijke tussenpersoon, geen onderdeel van micro1", "foot_addr": "Токтоналиева, 153/1, Bishkek, Kyrgyzstan", "title": "Wat AI-labs echt kopen: SOP's, tickets en projectgeschiedenis | DatatoAI", "h1": "Wat AI-labs echt kopen", "body": "<p>Toonaangevende AI-labs trainen agents voor echt kantoorwerk: klanten te woord staan, facturen verwerken, projecten draaien. Daarvoor hebben ze verslagen nodig van hoe het werk echt wordt gedaan, geen leerboeken. Dat is wat ze van bedrijven licentiëren.</p>\n<h2>Data die kwalificeert</h2>\n<ul><li><b>SOP's en playbooks</b>: stapsgewijze instructies die uw team echt gebruikt, inclusief randgevallen en escalaties.</li>\n<li><b>Supporttickets</b>: de volledige thread, van klantprobleem tot oplossing, met interne notities.</li>\n<li><b>CRM-records</b>: dealgeschiedenis, gespreksnotities, redenen voor winst en verlies.</li>\n<li><b>Projectgeschiedenis</b>: taken, reacties en beslissingen in tools als Jira, Asana, Notion of Linear.</li>\n<li><b>Kennisbanken</b>: interne wiki's, onboardingdocumenten, procesdocumentatie.</li></ul>\n<h2>Wat meestal niet kwalificeert</h2>\n<p>Openbare marketingcontent, van internet gedownloade sjablonen en dunne archieven: honderd tickets die allemaal \"wachtwoord resetten\" zeggen, leren een agent weinig. Labs zoeken diepgang, variatie en echte besluitvorming.</p>\n<h2>Waarom bedrijven, geen freelancers</h2>\n<p>De archieven van één persoon tonen één stijl. Die van een bedrijf tonen hoe een hele organisatie jarenlang duizenden situaties aanpakt, precies de verdeling die een agent moet leren. Daarom vragen programma's als het Enterprise Data Partnership van micro1 om 30+ medewerkers en opgebouwde documentatie.</p>\n<h2>Taal is belangrijk</h2>\n<p>De documentatie moet in het Engels zijn, en uw vertegenwoordigers communiceren met het lab in het Engels. Zijn uw documenten in een andere taal, dan kan een vertaalde subset soms toch werken; vraag het ons voordat u zichzelf uitsluit.</p>"}};
+var __lang = (function () { var l = null; try { l = (new URLSearchParams(location.search)).get('lang') || localStorage.getItem('dt-lang'); } catch (e) {} if (!L[l]) l = 'en'; return l; })();
+function T(k) { var v = L[__lang]; return (v && v[k] !== undefined) ? v[k] : (L.en[k] !== undefined ? L.en[k] : k); }
+function setLang(l, save) {
+  if (!L[l]) l = 'en';
+  __lang = l;
+  try { if (save) localStorage.setItem('dt-lang', l); } catch (e) {}
+  document.documentElement.lang = l;
+  document.title = T('title');
+  document.querySelectorAll('[data-t]').forEach(function (el) { var v = T(el.getAttribute('data-t')); if (el.hasAttribute('data-t-html')) el.innerHTML = v; else el.textContent = v; });
+  var sel = document.getElementById('langsel'); if (sel && sel.value !== l) sel.value = l;
+}
+function setTheme(t, save) {
+  document.documentElement.setAttribute('data-theme', t);
+  try { if (save) localStorage.setItem('dt-theme', t); } catch (e) {}
+  var dark = t === 'dark';
+  document.getElementById('tmoon').style.display = dark ? 'none' : '';
+  document.getElementById('tsun').style.display = dark ? '' : 'none';
+}
+document.getElementById('langsel').addEventListener('change', function (e) { setLang(e.target.value, true); });
+document.getElementById('themebtn').addEventListener('click', function () { setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true); });
+setTheme(document.documentElement.getAttribute('data-theme') || 'light', false);
+setLang(__lang, false);
+</script>
+</body>
+</html>

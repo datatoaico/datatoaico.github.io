@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>try{var __t=localStorage.getItem('dt-theme')||((new URLSearchParams(location.search)).get('theme'));if(__t!=='dark'&&__t!=='light')__t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',__t)}catch(e){}</script>
+<title>What is your company&#x27;s data worth? | DatatoAI</title>
+<meta name="description" content="What moves a data-licensing payout from $100K to $3M+: volume, depth, uniqueness, industry and demand. Honest ranges and how to estimate yours.">
+<link rel="canonical" href="https://datatoai.co/guide-data-worth.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b1220; --ink2:#33415c; --muted:#5c6b85;
+  --bg:#f6f8fc; --card:#ffffff; --line:#e3e9f4;
+  --blue:#2f6bff; --blue2:#1e4fd6; --violet:#7c5cff;
+  --green:#12a15c; --green-bg:#e7f8f0;
+  --radius:18px; --shadow:0 10px 30px rgba(15,35,80,.08);
+}
+[data-theme=dark]{color-scheme:dark;--ink:#e8edf7;--ink2:#b9c3d8;--muted:#8fa0bd;--bg:#0b1220;--card:#141d31;--line:#273350;--blue:#5a8bff;--blue2:#7ba2ff;--violet:#9d86ff;--green:#2fbf7a;--green-bg:#0f2c20;--shadow:0 10px 30px rgba(0,0,0,.45)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:50;background:rgba(246,248,252,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+[data-theme=dark] nav{background:rgba(11,18,32,.85)}
+.nav-in{max-width:1120px;margin:0 auto;padding:12px 22px;display:flex;align-items:center;gap:16px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:19px}
+.logo b{color:var(--blue)}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:10px}
+.back{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500}
+.back:hover{color:var(--ink)}
+.tt{background:none;border:1px solid var(--line);border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink2)}
+.langsel{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:6px 8px;font:inherit;font-size:13.5px}
+main{padding:52px 0 70px}
+.eyebrow{display:inline-block;background:#e8efff;border:1px solid #cfddff;color:var(--blue2);border-radius:999px;padding:4px 14px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+[data-theme=dark] .eyebrow{background:#1a2742;border-color:#2c3d63;color:#9db8ff}
+h1{font-family:"Space Grotesk",Inter,sans-serif;font-size:clamp(28px,4.6vw,40px);line-height:1.15;margin:18px 0 14px;letter-spacing:-.01em}
+.meta{color:var(--muted);font-size:13.5px;margin-bottom:30px}
+article h2{font-family:"Space Grotesk",Inter,sans-serif;font-size:22px;margin:34px 0 10px}
+article p{margin:12px 0;color:var(--ink2)}
+article ul{margin:12px 0 12px 4px;padding-left:20px;color:var(--ink2)}
+article li{margin:6px 0}
+article b{color:var(--ink)}
+.cta{margin-top:44px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px;text-align:center}
+.cta h2{font-family:"Space Grotesk",Inter,sans-serif;font-size:20px;margin-bottom:8px}
+.cta p{color:var(--muted);font-size:14.5px;margin-bottom:16px}
+.btn{display:inline-block;border-radius:12px;padding:12px 22px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.btn-p{background:linear-gradient(135deg,var(--blue),var(--violet));color:#fff}
+.btn-g{background:var(--card);color:var(--ink);border-color:var(--line);margin-left:10px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:13.5px}
+.f-grid{max-width:1120px;margin:0 auto;padding:0 22px;display:grid;gap:6px}
+a.inl{color:var(--blue)}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-in">
+    <a class="logo" href="/"><img src="/logo-star.png" alt="" width="30" height="30">Datato<b>AI</b></a>
+    <div class="nav-right">
+      <a class="back" href="/#guides" data-t="back">← All guides</a>
+      <button class="tt" id="themebtn" type="button" aria-label="Theme"><svg id="tmoon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg id="tsun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <select class="langsel" id="langsel" aria-label="Language">
+        <option value="en">EN</option><option value="de">DE</option><option value="fr">FR</option><option value="nl">NL</option>
+      </select>
+    </div>
+  </div>
+</nav>
+<main>
+  <div class="wrap">
+    <span class="eyebrow" data-t="eb">Guide</span>
+    <h1 data-t="h1">What is your company&#x27;s data worth?</h1>
+    <div class="meta" data-t="meta"></div>
+    <article id="art" data-t="body" data-t-html></article>
+    <div class="cta">
+      <h2 data-t="cta_h">Check whether your company qualifies</h2>
+      <p data-t="cta_p">Two minutes, an indicative payout range, no obligations.</p>
+      <a class="btn btn-p" href="/#quiz" data-t="cta_q">Open the qualifier</a>
+      <a class="btn btn-g" href="/#contact" data-t="cta_c">Ask a question</a>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="f-grid">
+    <div data-t="foot1">© 2026 DatatoAI · Independent intermediary, not part of micro1</div>
+    <div class="f-addr" data-t="foot_addr">Токтоналиева, 153/1, Bishkek, Kyrgyzstan</div>
+  </div>
+</footer>
+<script>
+var L = {"en": {"back": "← All guides", "eb": "Guide", "meta": "DatatoAI guides · 5 min read", "cta_h": "Check whether your company qualifies", "cta_p": "Two minutes, an indicative payout range, no obligations.", "cta_q": "Open the qualifier", "cta_c": "Ask a question", "foot1": "© 2026 DatatoAI · Independent intermediary, not part of micro1", "foot_addr": "Токтоналиева, 153/1, Bishkek, Kyrgyzstan", "title": "What is your company's data worth? | DatatoAI", "h1": "What is your company's data worth?", "body": "<p>One-time payouts in micro1's program range from $100K to $3M+ per partnership. That is a wide range. Here is what actually moves a company from the bottom of it to the top.</p>\n<h2>The five factors</h2>\n<ul><li><b>Volume with depth.</b> Ten years of tickets beat ten thousand tickets from last quarter. Labs want long histories where decisions, not just outcomes, are visible.</li>\n<li><b>Variety.</b> Support alone is worth less than support plus CRM plus SOPs plus project histories. Each source shows a different kind of work.</li>\n<li><b>Uniqueness.</b> A workflow only your industry runs (field-service dispatch, claims handling, lab protocols) is scarcer than generic office work, and scarcity prices higher.</li>\n<li><b>Documentation quality.</b> Structured, written-down processes in English are worth more than the same knowledge living in people's heads.</li>\n<li><b>Current demand.</b> Labs fund specific capabilities each quarter. When your industry matches a priority, offers rise.</li></ul>\n<h2>Honest expectations</h2>\n<p>Most companies should anchor on the one-time payment, not the headline maximum. The $3M+ end is real but reserved for large, deep, well-documented operations in high-demand industries. A mid-size company with a few solid years of tickets and SOPs lands lower, and that is still meaningful money for data you already have.</p>\n<p>The optional $1–2M a year from agent trajectories is a separate program for selected companies, not a default part of every deal.</p>\n<h2>How to get your number</h2>\n<p>Our qualifier replicates micro1's payout calculator and gives an indicative range in two minutes. The final amount comes from micro1's own assessment of your actual data.</p>"}, "de": {"back": "← Alle Guides", "eb": "Guide", "meta": "DatatoAI Guides · 5 Min. Lesezeit", "cta_h": "Prüfen Sie, ob Ihr Unternehmen passt", "cta_p": "Zwei Minuten, eine unverbindliche Spanne, keine Verpflichtungen.", "cta_q": "Qualifier öffnen", "cta_c": "Frage stellen", "foot1": "© 2026 DatatoAI · Unabhängiger Vermittler, nicht Teil von micro1", "foot_addr": "Токтоналиева, 153/1, Bishkek, Kyrgyzstan", "title": "Was sind die Daten Ihres Unternehmens wert? | DatatoAI", "h1": "Was sind die Daten Ihres Unternehmens wert?", "body": "<p>Einmalzahlungen im Programm von micro1 reichen von 100.000 bis über 3 Mio. $ pro Partnerschaft. Eine breite Spanne. Hier steht, was ein Unternehmen wirklich vom unteren zum oberen Ende bewegt.</p>\n<h2>Die fünf Faktoren</h2>\n<ul><li><b>Volumen mit Tiefe.</b> Zehn Jahre Tickets schlagen zehntausend Tickets aus dem letzten Quartal. Labore wollen lange Historien, in denen Entscheidungen sichtbar sind, nicht nur Ergebnisse.</li>\n<li><b>Vielfalt.</b> Support allein ist weniger wert als Support plus CRM plus SOPs plus Projektverläufe. Jede Quelle zeigt eine andere Art von Arbeit.</li>\n<li><b>Einzigartigkeit.</b> Ein Workflow, den nur Ihre Branche kennt (Außendienst-Disposition, Schadenbearbeitung, Laborprotokolle), ist seltener als generische Büroarbeit, und Seltenheit kostet mehr.</li>\n<li><b>Dokumentationsqualität.</b> Strukturierte, aufgeschriebene Prozesse auf Englisch sind mehr wert als dasselbe Wissen in Köpfen.</li>\n<li><b>Aktuelle Nachfrage.</b> Labore finanzieren pro Quartal bestimmte Fähigkeiten. Passt Ihre Branche zu einer Priorität, steigen die Angebote.</li></ul>\n<h2>Ehrliche Erwartungen</h2>\n<p>Die meisten Unternehmen sollten sich an der Einmalzahlung orientieren, nicht am maximalen Schlagzeilenwert. Das obere Ende über 3 Mio. $ ist real, aber großen, tiefen, gut dokumentierten Betrieben in gefragten Branchen vorbehalten. Ein mittelgroßes Unternehmen mit ein paar soliden Jahren an Tickets und SOPs landet darunter, und das ist immer noch bedeutendes Geld für Daten, die Sie bereits haben.</p>\n<p>Die optionalen 1–2 Mio. $ pro Jahr aus Agent-Trajektorien sind ein separates Programm für ausgewählte Unternehmen, kein Standardbestandteil jedes Deals.</p>\n<h2>Wie Sie Ihre Zahl bekommen</h2>\n<p>Unser Qualifier bildet den Auszahlungsrechner von micro1 nach und zeigt in zwei Minuten eine unverbindliche Spanne. Der endgültige Betrag kommt aus der Bewertung Ihrer echten Daten durch micro1.</p>"}, "fr": {"back": "← Tous les guides", "eb": "Guide", "meta": "Guides DatatoAI · 5 min de lecture", "cta_h": "Vérifiez si votre entreprise est éligible", "cta_p": "Deux minutes, une fourchette indicative, sans engagement.", "cta_q": "Ouvrir le qualificateur", "cta_c": "Poser une question", "foot1": "© 2026 DatatoAI · Intermédiaire indépendant, ne fait pas partie de micro1", "foot_addr": "Токтоналиева, 153/1, Bishkek, Kyrgyzstan", "title": "Combien valent les données de votre entreprise ? | DatatoAI", "h1": "Combien valent les données de votre entreprise ?", "body": "<p>Les paiements uniques du programme micro1 vont de 100 K$ à plus de 3 M$ par partenariat. C'est une large fourchette. Voici ce qui fait réellement passer une entreprise du bas vers le haut.</p>\n<h2>Les cinq facteurs</h2>\n<ul><li><b>Volume avec profondeur.</b> Dix ans de tickets valent mieux que dix mille tickets du dernier trimestre. Les labos veulent de longues histoires où les décisions sont visibles, pas seulement les résultats.</li>\n<li><b>Variété.</b> Le support seul vaut moins que support plus CRM plus SOP plus historiques de projets. Chaque source montre un type de travail différent.</li>\n<li><b>Unicité.</b> Un flux de travail propre à votre secteur (dispatch d'interventions, gestion de sinistres, protocoles de labo) est plus rare que le travail de bureau générique, et la rareté se paie.</li>\n<li><b>Qualité de documentation.</b> Des processus structurés et écrits en anglais valent plus que le même savoir dans les têtes.</li>\n<li><b>Demande actuelle.</b> Les labos financent des capacités précises chaque trimestre. Si votre secteur correspond à une priorité, les offres montent.</li></ul>\n<h2>Des attentes honnêtes</h2>\n<p>La plupart des entreprises devraient se concentrer sur le paiement unique, pas sur le maximum affiché. Le haut de fourchette au-delà de 3 M$ est réel mais réservé à de grandes organisations, profondes et bien documentées, dans des secteurs demandés. Une entreprise moyenne avec quelques bonnes années de tickets et de SOP arrive plus bas, et cela reste une somme significative pour des données que vous avez déjà.</p>\n<p>Le 1 à 2 M$ par an optionnel issu des trajectoires d'agents est un programme séparé pour des entreprises sélectionnées, pas un élément par défaut de chaque accord.</p>\n<h2>Comment obtenir votre chiffre</h2>\n<p>Notre qualificateur reproduit le calculateur de micro1 et donne une fourchette indicative en deux minutes. Le montant final vient de l'évaluation de vos données réelles par micro1.</p>"}, "nl": {"back": "← Alle gidsen", "eb": "Gids", "meta": "DatatoAI-gidsen · 5 min lezen", "cta_h": "Controleer of uw bedrijf in aanmerking komt", "cta_p": "Twee minuten, een indicatieve marge, geen verplichtingen.", "cta_q": "Open de kwalificatiecheck", "cta_c": "Stel een vraag", "foot1": "© 2026 DatatoAI · Onafhankelijke tussenpersoon, geen onderdeel van micro1", "foot_addr": "Токтоналиева, 153/1, Bishkek, Kyrgyzstan", "title": "Wat is de data van uw bedrijf waard? | DatatoAI", "h1": "Wat is de data van uw bedrijf waard?", "body": "<p>Eenmalige uitbetalingen in het programma van micro1 lopen van $100K tot meer dan $3M per partnerschap. Een brede marge. Dit is wat een bedrijf echt van onder naar boven beweegt.</p>\n<h2>De vijf factoren</h2>\n<ul><li><b>Volume met diepgang.</b> Tien jaar tickets verslaat tienduizend tickets van vorig kwartaal. Labs willen lange historie waarin beslissingen zichtbaar zijn, niet alleen uitkomsten.</li>\n<li><b>Variatie.</b> Support alleen is minder waard dan support plus CRM plus SOP's plus projectgeschiedenis. Elke bron toont een ander soort werk.</li>\n<li><b>Uniekheid.</b> Een workflow die alleen uw branche kent (field-service planning, claimsafhandeling, laboratoriumprotocollen) is schaarser dan generiek kantoorwerk, en schaarste betaalt meer.</li>\n<li><b>Documentatiekwaliteit.</b> Gestructureerde, opgeschreven processen in het Engels zijn meer waard dan dezelfde kennis in hoofden.</li>\n<li><b>Huidige vraag.</b> Labs financieren per kwartaal specifieke vaardigheden. Past uw branche bij een prioriteit, dan stijgen de aanbiedingen.</li></ul>\n<h2>Eerlijke verwachtingen</h2>\n<p>De meeste bedrijven doen er goed aan zich op de eenmalige betaling te richten, niet op het maximum uit de kop. De bovenkant boven $3M is echt, maar weggelegd voor grote, diepe, goed gedocumenteerde organisaties in gevraagde branches. Een middelgroot bedrijf met een paar solide jaren aan tickets en SOP's komt lager uit, en dat is nog steeds een forse som voor data die u al heeft.</p>\n<p>De optionele $1–2M per jaar uit agenttrajecten is een apart programma voor geselecteerde bedrijven, geen standaardonderdeel van elke deal.</p>\n<h2>Hoe u uw getal krijgt</h2>\n<p>Onze kwalificatiecheck repliceert de uitbetalingscalculator van micro1 en geeft in twee minuten een indicatieve marge. Het definitieve bedrag komt uit de beoordeling van uw echte data door micro1.</p>"}};
+var __lang = (function () { var l = null; try { l = (new URLSearchParams(location.search)).get('lang') || localStorage.getItem('dt-lang'); } catch (e) {} if (!L[l]) l = 'en'; return l; })();
+function T(k) { var v = L[__lang]; return (v && v[k] !== undefined) ? v[k] : (L.en[k] !== undefined ? L.en[k] : k); }
+function setLang(l, save) {
+  if (!L[l]) l = 'en';
+  __lang = l;
+  try { if (save) localStorage.setItem('dt-lang', l); } catch (e) {}
+  document.documentElement.lang = l;
+  document.title = T('title');
+  document.querySelectorAll('[data-t]').forEach(function (el) { var v = T(el.getAttribute('data-t')); if (el.hasAttribute('data-t-html')) el.innerHTML = v; else el.textContent = v; });
+  var sel = document.getElementById('langsel'); if (sel && sel.value !== l) sel.value = l;
+}
+function setTheme(t, save) {
+  document.documentElement.setAttribute('data-theme', t);
+  try { if (save) localStorage.setItem('dt-theme', t); } catch (e) {}
+  var dark = t === 'dark';
+  document.getElementById('tmoon').style.display = dark ? 'none' : '';
+  document.getElementById('tsun').style.display = dark ? '' : 'none';
+}
+document.getElementById('langsel').addEventListener('change', function (e) { setLang(e.target.value, true); });
+document.getElementById('themebtn').addEventListener('click', function () { setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true); });
+setTheme(document.documentElement.getAttribute('data-theme') || 'light', false);
+setLang(__lang, false);
+</script>
+</body>
+</html>
