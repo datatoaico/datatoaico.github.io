@@ -188,6 +188,19 @@ footer .f-grid{display:flex;justify-content:space-between;gap:20px;flex-wrap:wra
   .scheme-cap .cap-d{display:none}
   .scheme-cap .cap-m{display:inline}
 }
+
+/* long-text / auto-translation hardening */
+html,body{overflow-x:clip}
+body{overflow-wrap:break-word}
+img,svg,canvas,video{max-width:100%}
+.stat,.card,.bitem,.q-grid>*,.f-row>*,.contact-grid>*,.cards>*,.blist>*,.hero-cta>*{min-width:0}
+@media(max-width:640px){
+  .nav-in{gap:12px}
+  nav .btn{margin-left:0;flex:none;white-space:nowrap;padding:9px 12px;font-size:12.5px;max-width:48vw;overflow:hidden;text-overflow:ellipsis}
+  .logo{font-size:18px}
+  .stat b{white-space:normal;overflow-wrap:anywhere}
+  .c-direct-btns .btn{min-width:min(220px,100%);white-space:normal}
+}
 </style>
 </head>
 <body>
