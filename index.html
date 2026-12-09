@@ -137,7 +137,7 @@ summary{cursor:pointer;list-style:none;padding:18px 22px;font-weight:600;font-si
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";font-family:"Space Grotesk";font-size:22px;color:var(--blue);flex:none;transition:transform .15s}
 details[open] summary::after{transform:rotate(45deg)}
-details .body{padding:0 22px 18px;color:var(--ink2);font-size:14.5px}
+details .body{padding:0 22px 18px;color:var(--ink2);font-size:14.5px;overflow:hidden}
 details .body ul{margin:6px 0 6px 18px}
 details .body li{margin:3px 0}
 
@@ -928,6 +928,38 @@ document.getElementById('langsel').addEventListener('change', function () { setL
 try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) { if (!localStorage.getItem('dt-theme')) setTheme(e.matches ? 'dark' : 'light', false); }); } catch (e) {}
 setLang(__lang, false);
 
+/* ---------- FAQ smooth expand / collapse ---------- */
+(function () {
+  var reduceMQ = matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll('.faq details').forEach(function (d) {
+    var summary = d.querySelector('summary'), body = d.querySelector('.body');
+    if (!summary || !body) return;
+    summary.addEventListener('click', function (e) {
+      if (reduceMQ.matches || d.dataset.busy) return; /* reduced motion: native instant toggle */
+      e.preventDefault();
+      d.dataset.busy = '1';
+      var cs = getComputedStyle(body);
+      var pt = cs.paddingTop, pb = cs.paddingBottom;
+      if (d.open) {
+        var h = body.offsetHeight;
+        var a = body.animate(
+          [{ height: h + 'px', paddingTop: pt, paddingBottom: pb, opacity: 1 },
+           { height: '0px', paddingTop: '0px', paddingBottom: '0px', opacity: 0 }],
+          { duration: 280, easing: 'ease-in-out' });
+        a.onfinish = function () { d.open = false; delete d.dataset.busy; };
+      } else {
+        d.open = true;
+        var h2 = body.offsetHeight;
+        var a2 = body.animate(
+          [{ height: '0px', paddingTop: '0px', paddingBottom: '0px', opacity: 0, transform: 'translateY(-8px)' },
+           { height: h2 + 'px', paddingTop: pt, paddingBottom: pb, opacity: 1, transform: 'translateY(0)' }],
+          { duration: 340, easing: 'cubic-bezier(.25,.8,.3,1)' });
+        a2.onfinish = function () { delete d.dataset.busy; };
+      }
+    });
+  });
+})();
+
 /* ---------- smooth reveal on scroll + entrance ---------- */
 (function () {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -953,4 +985,4 @@ setLang(__lang, false);
 })();
 </script>
 </body>
-  </html>
+              </html>
