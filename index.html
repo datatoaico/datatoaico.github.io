@@ -303,6 +303,16 @@ html[data-audience=candidates] .nav-in .tt{margin-left:auto}
 .candidate-intro{color:var(--ink2);font-size:18px;line-height:1.58;max-width:540px}
 .candidate-actions{display:flex;align-items:stretch;flex-wrap:wrap;gap:10px;margin:25px 0 13px}
 .candidate-actions .btn{min-height:44px;padding:10px 15px;font-size:14px;text-align:center}
+.candidate-expect{padding:clamp(24px,4vw,50px) 0 clamp(30px,5vw,66px);scroll-margin-top:92px}
+.candidate-expect h2{font-size:clamp(25px,3.1vw,34px);margin-bottom:17px}
+.candidate-expect-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.candidate-expect-grid>div{padding:clamp(17px,2vw,25px);border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.candidate-expect-grid h3{font-size:17px;line-height:1.3;margin-bottom:6px}
+.candidate-expect p{font-size:14px;line-height:1.55;color:var(--ink2)}
+.candidate-source{margin-top:16px}
+.candidate-source a{color:var(--blue2);text-decoration:underline;text-underline-offset:3px}
+.candidate-source a:focus-visible{outline:2px solid var(--blue2);outline-offset:3px}
+@media(max-width:640px){.candidate-expect-grid{grid-template-columns:1fr}}
 .candidate-referral{padding:0 0 clamp(44px,6vw,84px)}
 .candidate-referral-panel{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:19px 30px;padding:clamp(20px,4vw,40px);background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}
 .candidate-referral-panel h2{font-size:clamp(24px,3vw,34px);margin-bottom:7px}
@@ -672,11 +682,27 @@ html[data-audience=candidates] .nav-in .tt{margin-left:auto}
     <div class="candidate-steps">
       <h2 data-t="cand_steps">How it works</h2>
       <ol role="list">
-        <li><div><h3 data-t="cand_1h">Choose a role</h3><p data-t="cand_1p">Look for a project that matches your skills and experience.</p></div></li>
-        <li><div><h3 data-t="cand_2h">Apply on micro1</h3><p data-t="cand_2p">micro1 reviews your application. An AI interview or skills assessment may be required.</p></div></li>
-        <li><div><h3 data-t="cand_3h">Get matched to a project</h3><p data-t="cand_3p">micro1 handles matching and onboarding. Applying does not guarantee work.</p></div></li>
+        <li><div><h3 data-t="cand_1h">Find a project</h3><p data-t="cand_1p">Browse open roles and apply directly for opportunities that match your skills and experience.</p></div></li>
+        <li><div><h3 data-t="cand_2h">Verify your skills</h3><p data-t="cand_2p">The application process includes an AI interview. You can also certify specific skills on the micro1 platform.</p></div></li>
+        <li><div><h3 data-t="cand_3h">Hear back from micro1</h3><p data-t="cand_3p">Certification makes you eligible for relevant projects, but does not guarantee placement. If selected, you’ll receive onboarding details by email.</p></div></li>
       </ol>
     </div>
+  </div>
+</section>
+<section class="candidate-expect" data-candidate-only aria-labelledby="candidate-expect-title" id="candidate-expect">
+  <div class="wrap">
+    <h2 id="candidate-expect-title" data-t="cand_expect_title">What to expect</h2>
+    <div class="candidate-expect-grid">
+      <div>
+        <h3 data-t="cand_work_h">Remote, flexible projects</h3>
+        <p data-t="cand_work_p">Work on AI training projects in fields such as engineering, finance, healthcare, law, linguistics and film. Many projects can fit around other work or studies.</p>
+      </div>
+      <div>
+        <h3 data-t="cand_status_h">Track your application</h3>
+        <p data-t="cand_status_p">Check your talent dashboard for updates. While you wait, keep your profile up to date and certify additional skills to be considered for more projects.</p>
+      </div>
+    </div>
+    <p class="candidate-source"><span data-t="cand_eligibility">micro1 recruits globally, with some location restrictions.</span> <a href="https://www.micro1.ai/experts" data-t="cand_experts_link">Check eligibility and read the expert FAQ on micro1</a>.</p>
   </div>
 </section>
 <section class="candidate-referral" data-candidate-only aria-labelledby="candidate-referral-title">
@@ -717,14 +743,21 @@ var audienceCopy = {
     "cand_jobs": "Browse jobs on micro1",
     "cand_disclosure": "DatatoAI is independent of micro1. A qualified referral may earn a fee.",
     "cand_steps": "How it works",
-    "cand_1h": "Choose a role",
-    "cand_1p": "Look for a project that matches your skills and experience.",
-    "cand_2h": "Apply on micro1",
-    "cand_2p": "micro1 reviews your application. An AI interview or skills assessment may be required.",
-    "cand_3h": "Get matched to a project",
-    "cand_3p": "micro1 handles matching and onboarding. Applying does not guarantee work.",
+    "cand_1h": "Find a project",
+    "cand_1p": "Browse open roles and apply directly for opportunities that match your skills and experience.",
+    "cand_2h": "Verify your skills",
+    "cand_2p": "The application process includes an AI interview. You can also certify specific skills on the micro1 platform.",
+    "cand_3h": "Hear back from micro1",
+    "cand_3p": "Certification makes you eligible for relevant projects, but does not guarantee placement. If selected, you’ll receive onboarding details by email.",
     "cand_ref_title": "Ready to apply?",
-    "cand_ref_apply": "Apply via the micro1 referral link"
+    "cand_ref_apply": "Apply via the micro1 referral link",
+    "cand_expect_title": "What to expect",
+    "cand_work_h": "Remote, flexible projects",
+    "cand_work_p": "Work on AI training projects in fields such as engineering, finance, healthcare, law, linguistics and film. Many projects can fit around other work or studies.",
+    "cand_status_h": "Track your application",
+    "cand_status_p": "Check your talent dashboard for updates. While you wait, keep your profile up to date and certify additional skills to be considered for more projects.",
+    "cand_eligibility": "micro1 recruits globally, with some location restrictions.",
+    "cand_experts_link": "Check eligibility and read the expert FAQ on micro1"
   },
   "de": {
     "audience_label": "Zielgruppe auswählen",
@@ -738,14 +771,21 @@ var audienceCopy = {
     "cand_jobs": "Stellen bei micro1 ansehen",
     "cand_disclosure": "DatatoAI ist von micro1 unabhängig. Für qualifizierte Empfehlungen kann eine Vergütung anfallen.",
     "cand_steps": "So funktioniert es",
-    "cand_1h": "Passende Stelle finden",
-    "cand_1p": "Suchen Sie ein Projekt, das zu Ihren Fähigkeiten und Ihrer Erfahrung passt.",
-    "cand_2h": "Bei micro1 bewerben",
-    "cand_2p": "micro1 prüft Ihre Bewerbung. Ein KI-Interview oder ein Fachtest kann erforderlich sein.",
-    "cand_3h": "Einem Projekt zugeordnet werden",
-    "cand_3p": "micro1 übernimmt die Projektauswahl und das Onboarding. Eine Bewerbung garantiert keinen Auftrag.",
+    "cand_1h": "Ein Projekt finden",
+    "cand_1p": "Sehen Sie sich offene Stellen an und bewerben Sie sich direkt auf Angebote, die zu Ihren Fähigkeiten und Ihrer Erfahrung passen.",
+    "cand_2h": "Kenntnisse nachweisen",
+    "cand_2p": "Zum Bewerbungsprozess gehört ein KI-Interview. Auf der micro1-Plattform können Sie auch einzelne Fähigkeiten zertifizieren lassen.",
+    "cand_3h": "Rückmeldung von micro1 erhalten",
+    "cand_3p": "Mit einer Zertifizierung kommen Sie für passende Projekte infrage. Sie garantiert jedoch keine Vermittlung. Wenn Sie ausgewählt werden, erhalten Sie die Informationen zum Einstieg per E-Mail.",
     "cand_ref_title": "Bereit für die Bewerbung?",
-    "cand_ref_apply": "Über den micro1-Empfehlungslink bewerben"
+    "cand_ref_apply": "Über den micro1-Empfehlungslink bewerben",
+    "cand_expect_title": "Was Sie erwartet",
+    "cand_work_h": "Flexible Remote-Projekte",
+    "cand_work_p": "Arbeiten Sie an KI-Trainingsprojekten in Bereichen wie Ingenieurwesen, Finanzen, Gesundheitswesen, Recht, Linguistik und Film. Viele Projekte lassen sich mit Beruf oder Studium vereinbaren.",
+    "cand_status_h": "Bewerbungsstatus prüfen",
+    "cand_status_p": "Den aktuellen Stand sehen Sie in Ihrem Talent-Dashboard. Halten Sie Ihr Profil aktuell und lassen Sie weitere Fähigkeiten zertifizieren, um für mehr Projekte infrage zu kommen.",
+    "cand_eligibility": "micro1 sucht weltweit nach Fachkräften. Für manche Wohnorte gelten Einschränkungen.",
+    "cand_experts_link": "Teilnahmevoraussetzungen und FAQ für Fachkräfte bei micro1"
   },
   "fr": {
     "audience_label": "Choisir le public du site",
@@ -759,14 +799,21 @@ var audienceCopy = {
     "cand_jobs": "Voir les offres sur micro1",
     "cand_disclosure": "DatatoAI est indépendant de micro1. Un parrainage éligible peut donner lieu à une commission.",
     "cand_steps": "Comment ça marche",
-    "cand_1h": "Choisissez un poste",
-    "cand_1p": "Cherchez un projet qui correspond à vos compétences et à votre expérience.",
-    "cand_2h": "Postulez sur micro1",
-    "cand_2p": "micro1 examine votre candidature. Un entretien avec une IA ou une évaluation de vos compétences peut être nécessaire.",
-    "cand_3h": "Intégrez un projet",
-    "cand_3p": "micro1 gère la sélection et l’intégration aux projets. Postuler ne garantit pas une mission.",
+    "cand_1h": "Trouver un projet",
+    "cand_1p": "Consultez les offres et postulez directement à celles qui correspondent à vos compétences et à votre expérience.",
+    "cand_2h": "Faire valider vos compétences",
+    "cand_2p": "Le processus de candidature comprend un entretien avec une IA. Vous pouvez aussi faire certifier des compétences précises sur la plateforme micro1.",
+    "cand_3h": "Recevoir une réponse de micro1",
+    "cand_3p": "La certification vous permet d’être pris en compte pour des projets adaptés, sans vous garantir de mission. Si vous êtes retenu, vous recevrez par e-mail les informations pour démarrer.",
     "cand_ref_title": "Prêt à postuler ?",
-    "cand_ref_apply": "Postuler via le lien de parrainage micro1"
+    "cand_ref_apply": "Postuler via le lien de parrainage micro1",
+    "cand_expect_title": "À quoi vous attendre",
+    "cand_work_h": "Des projets flexibles à distance",
+    "cand_work_p": "Contribuez à des projets d’entraînement de l’IA dans des domaines comme l’ingénierie, la finance, la santé, le droit, la linguistique et le cinéma. Beaucoup de projets sont compatibles avec une autre activité professionnelle ou des études.",
+    "cand_status_h": "Suivre votre candidature",
+    "cand_status_p": "Consultez votre tableau de bord candidat pour suivre votre dossier. En attendant, mettez votre profil à jour et faites certifier d’autres compétences pour être pris en compte sur davantage de projets.",
+    "cand_eligibility": "micro1 recrute dans le monde entier, avec certaines restrictions liées au lieu de résidence.",
+    "cand_experts_link": "Consulter les critères d’éligibilité et la FAQ pour les experts sur micro1"
   },
   "nl": {
     "audience_label": "Kies voor wie de site bedoeld is",
@@ -780,14 +827,21 @@ var audienceCopy = {
     "cand_jobs": "Bekijk vacatures bij micro1",
     "cand_disclosure": "DatatoAI is onafhankelijk van micro1. Een verwijzing die aan de voorwaarden voldoet, kan een vergoeding opleveren.",
     "cand_steps": "Zo werkt het",
-    "cand_1h": "Kies een functie",
-    "cand_1p": "Zoek een project dat past bij je vaardigheden en ervaring.",
-    "cand_2h": "Solliciteer bij micro1",
-    "cand_2p": "micro1 beoordeelt je sollicitatie. Een gesprek met AI of een vaardigheidstoets kan nodig zijn.",
-    "cand_3h": "Word gekoppeld aan een project",
-    "cand_3p": "micro1 koppelt kandidaten aan projecten en regelt het inwerken. Solliciteren biedt geen garantie op werk.",
+    "cand_1h": "Zoek een project",
+    "cand_1p": "Bekijk openstaande vacatures en solliciteer direct op functies die bij je vaardigheden en ervaring passen.",
+    "cand_2h": "Laat je vaardigheden beoordelen",
+    "cand_2p": "Een AI-interview maakt deel uit van de sollicitatieprocedure. Via het micro1-platform kun je ook specifieke vaardigheden laten certificeren.",
+    "cand_3h": "Ontvang bericht van micro1",
+    "cand_3p": "Met certificering kom je in aanmerking voor passende projecten, maar je bent niet verzekerd van een plek. Als je wordt geselecteerd, ontvang je per e-mail informatie over de start.",
     "cand_ref_title": "Klaar om te solliciteren?",
-    "cand_ref_apply": "Solliciteer via de micro1-verwijzingslink"
+    "cand_ref_apply": "Solliciteer via de micro1-verwijzingslink",
+    "cand_expect_title": "Wat je kunt verwachten",
+    "cand_work_h": "Flexibele projecten op afstand",
+    "cand_work_p": "Werk aan AI-trainingsprojecten op gebieden als techniek, financiën, gezondheidszorg, recht, taalkunde en film. Veel projecten zijn te combineren met ander werk of een studie.",
+    "cand_status_h": "Volg je sollicitatie",
+    "cand_status_p": "Bekijk de status in je kandidatendashboard. Houd je profiel intussen actueel en laat extra vaardigheden certificeren om voor meer projecten in aanmerking te komen.",
+    "cand_eligibility": "micro1 werft wereldwijd, met beperkingen voor bepaalde woonlanden en regio’s.",
+    "cand_experts_link": "Bekijk de voorwaarden en veelgestelde vragen voor experts bij micro1"
   }
 };
 Object.keys(audienceCopy).forEach(function (l) { Object.assign(L[l], audienceCopy[l]); });
